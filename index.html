@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON GYM | Push Your Limits</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Roboto', sans-serif; scroll-behavior: smooth; }
+        .impact-font { font-family: 'Anton', sans-serif; text-transform: uppercase; }
+        .text-neon { color: #DFFF00; }
+        .bg-neon { background-color: #DFFF00; }
+        
+        /* 역동적인 대각선 배경 효과 */
+        .skew-bg {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+
+        .hover-lift { transition: transform 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-10px); }
+    </style>
+</head>
+<body class="bg-[#0A0A0A] text-white">
+
+    <header class="fixed w-full z-50 bg-black/90 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="impact-font text-3xl tracking-tighter italic text-neon">IRON GYM</a>
+            <nav class="hidden md:flex space-x-8 text-[12px] font-black uppercase tracking-tighter">
+                <a href="#programs" class="hover:text-neon transition">Programs</a>
+                <a href="#trainers" class="hover:text-neon transition">Trainers</a>
+                <a href="#contact" class="hover:text-neon transition">Join Now</a>
+            </nav>
+            <button class="bg-neon text-black px-6 py-2 text-[12px] font-black uppercase italic">Free Pass</button>
+        </div>
+    </header>
+
+    <section class="relative h-screen flex items-center justify-center skew-bg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80" 
+             class="absolute inset-0 w-full h-full object-cover opacity-60" alt="Gym Hero">
+        <div class="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black"></div>
+        
+        <div class="relative z-10 text-center px-4">
+            <h1 class="impact-font text-7xl md:text-9xl mb-4 italic leading-none">NO PAIN<br><span class="text-neon">NO GAIN.</span></h1>
+            <p class="text-lg md:text-xl font-bold italic mb-10 text-gray-300">TRANSFORM YOUR BODY, TRANSFORM YOUR LIFE.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#programs" class="bg-white text-black px-10 py-4 font-black uppercase italic hover:bg-neon transition">Start Training</a>
+                <a href="#" class="border-2 border-white px-10 py-4 font-black uppercase italic hover:bg-white hover:text-black transition">View Schedule</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="impact-font text-5xl mb-16 italic underline decoration-neon underline-offset-8">Our Programs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-[#111] p-10 border-l-4 border-neon hover-lift">
+                    <i class="fa-solid fa-dumbbell text-4xl mb-6 text-neon"></i>
+                    <h3 class="impact-font text-2xl mb-4 italic">Power Lifting</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">전문화된 코칭으로 당신의 한계를 돌파하세요. 고중량 훈련을 위한 최상의 장비를 갖추고 있습니다.</p>
+                </div>
+                <div class="bg-[#111] p-10 border-l-4 border-white hover-lift">
+                    <i class="fa-solid fa-heart-pulse text-4xl mb-6"></i>
+                    <h3 class="impact-font text-2xl mb-4 italic">Cardio Blast</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">최단 시간 최고의 칼로리 소모를 보장합니다. 체지방 연소를 위한 체계적인 유산소 프로그램.</p>
+                </div>
+                <div class="bg-[#111] p-10 border-l-4 border-neon hover-lift">
+                    <i class="fa-solid fa-person-rays text-4xl mb-6 text-neon"></i>
+                    <h3 class="impact-font text-2xl mb-4 italic">Yoga Zen</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">유연성과 정신력을 동시에 기르는 요가 세션. 강한 몸 뒤에 숨겨진 유연한 정신을 단련합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trainers" class="py-24 bg-neon text-black">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-around text-center gap-12">
+            <div>
+                <p class="impact-font text-6xl">10+</p>
+                <p class="font-black uppercase text-sm">Expert Trainers</p>
+            </div>
+            <div>
+                <p class="impact-font text-6xl">500+</p>
+                <p class="font-black uppercase text-sm">Happy Clients</p>
+            </div>
+            <div>
+                <p class="impact-font text-6xl">24/7</p>
+                <p class="font-black uppercase text-sm">Open Access</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6 relative">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="impact-font text-6xl mb-8 italic">Ready to<br>Join the Tribe?</h2>
+                <p class="text-gray-400 mb-12">지금 등록하시면 첫 달 30% 할인 혜택을 드립니다. 더 이상 미루지 마세요. 당신의 변화는 오늘 시작됩니다.</p>
+                <form class="space-y-4">
+                    <input type="text" placeholder="YOUR NAME" class="w-full bg-[#111] border border-gray-800 p-4 font-bold focus:border-neon outline-none">
+                    <input type="email" placeholder="EMAIL ADDRESS" class="w-full bg-[#111] border border-gray-800 p-4 font-bold focus:border-neon outline-none">
+                    <button class="w-full bg-white text-black py-4 impact-font text-xl italic hover:bg-neon transition">Get Started</button>
+                </form>
+            </div>
+            <div class="h-[500px] overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80" 
+                     class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000" alt="Gym Space">
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-black border-t border-white/10 text-center">
+        <p class="impact-font text-xl tracking-tighter italic text-neon mb-4">IRON GYM</p>
+        <p class="text-[10px] text-gray-600 tracking-[0.5em] font-black uppercase">© 2026 IRON GYM. PREMIUM PORTFOLIO BY LUCAS.</p>
+    </footer>
+
+</body>
+</html>
